@@ -1,0 +1,8 @@
+{
+  "vid": "303A",
+  "pid": "1001",
+  "path_hint": "/dev/ttyACM0",
+  "autoconnect": true,
+  "match_mode": "vidpid",
+  "selected_port": "/dev/ttyACM0"
+}

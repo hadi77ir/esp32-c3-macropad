@@ -1,0 +1,30 @@
+[
+  {
+    "title": "Page 1",
+    "line1": "Editor Actions",
+    "line2": "VS Code",
+    "actions": [
+      "keys:Control_L+w",
+      "keys:Control_L+Page_Up",
+      "keys:Control_L+Page_Down",
+      "keys:Control_L+Shift_L+p",
+      "keys:Control_L+p",
+      "keys:Control_L+Shift_L+p",
+      "keys:Control_L+backslash"
+    ]
+  },
+  {
+    "title": "Page 2",
+    "line1": "Media Actions",
+    "line2": "",
+    "actions": [
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+    ]
+  }
+]
